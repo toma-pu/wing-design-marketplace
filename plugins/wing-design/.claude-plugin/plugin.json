@@ -1,0 +1,10 @@
+{
+  "name": "wing-design",
+  "displayName": "WING DESIGN",
+  "version": "1.0.0",
+  "description": "WING DESIGN（by PulseUp）: 参考サムネ・直したい点・新しい文言を渡すだけで、YouTubeサムネイルを作り、Claudeのキャンバス（その場で調整）とCanva取り込み用パワポで納品する。案件ごとのルールを呼び出し名で切り替え、修正の指摘を学習していく。外部APIキー不要、Claudeの利用枠だけで動く。",
+  "author": {
+    "name": "株式会社PulseUp"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "wing-design-marketplace",
+  "description": "WING DESIGN（株式会社PulseUp）: YouTubeサムネイルを案件ごとのルールで作り、Claudeのキャンバスと Canva で調整できる形で納品",
+  "owner": {
+    "name": "株式会社PulseUp"
+  },
+  "plugins": [
+    {
+      "name": "wing-design",
+      "source": "./plugins/wing-design",
+      "description": "参考サムネ・直したい点・新しい文言を渡すだけで、YouTubeサムネイルを作る。案件ごとのルールを呼び出し名で切り替え、Claudeのキャンバス（その場で調整）と Canva 取り込み用ファイルで納品する。外部APIキー不要。",
+      "version": "1.0.0"
+    }
+  ]
+}

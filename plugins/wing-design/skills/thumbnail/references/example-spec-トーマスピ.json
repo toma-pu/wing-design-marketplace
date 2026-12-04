@@ -1,0 +1,27 @@
+{
+  "title": "トーマスピ 自作自演が腑に落ちない本当の理由",
+  "size": [1280, 720],
+  "font": "noto-black",
+  "background": {"src": "bg.jpg", "shade_bottom": 0.55, "shade_height": 160},
+  "layers": [
+    {"type": "ellipse", "name": "図解_外の円", "x": 565, "y": 183, "w": 510, "h": 370, "fill": "#f8de95", "stroke": "#ffffff", "stroke_w": 6},
+    {"type": "ellipse", "name": "図解_中の円", "x": 630, "y": 278, "w": 380, "h": 270, "fill": "#b5daf4", "stroke": "#ffffff", "stroke_w": 6},
+    {"type": "ellipse", "name": "図解_内の円", "x": 700, "y": 381, "w": 240, "h": 164, "fill": "#f6bacb", "stroke": "#ffffff", "stroke_w": 6},
+    {"type": "text", "name": "図解_文字1", "x": 520, "y": 206, "w": 600, "align": "center", "runs": [{"t": "①望んでいない現実", "size": 34, "color": "#3a2a1a"}]},
+    {"type": "text", "name": "図解_文字2", "x": 520, "y": 296, "w": 600, "align": "center", "runs": [{"t": "②脳が自分を守る", "size": 34, "color": "#3a2a1a"}]},
+    {"type": "text", "name": "図解_文字3", "x": 520, "y": 427, "w": 600, "align": "center", "runs": [{"t": "③昔の設定", "size": 36, "color": "#b0002a"}]},
+    {"type": "text", "name": "図解_文字4", "x": 520, "y": 482, "w": 600, "align": "center", "runs": [{"t": "今も自動で動いている", "size": 22, "color": "#6a3a3a"}]},
+    {"type": "arrow", "name": "矢印", "x": 930, "y": 440, "w": 200, "h": 90, "d": "M190 20 Q150 80 30 62", "color": "#e60023", "outline": "#ffffff", "width": 9},
+    {"type": "text", "name": "ココが重要", "x": 1060, "y": 378, "w": 200, "align": "center", "rotate": 6, "lines": [
+      [{"t": "ココが", "size": 38, "color": "#e60023", "stroke": "#ffffff", "stroke_w": 4}],
+      [{"t": "重要", "size": 38, "color": "#e60023", "stroke": "#ffffff", "stroke_w": 4}]], "line_gap": 1.05},
+    {"type": "person", "name": "人物", "src": "person.png", "x": -40, "y": 90, "h": 640, "silhouette": {"grow": 8, "color": "#ffffff"}},
+    {"type": "text", "name": "上の文字", "x": 40, "y": 22, "w": 1212, "align": "right", "runs": [
+      {"t": "「自作自演」", "size": 118, "color": "#e60023", "stroke": "#ffffff", "stroke_w": 8, "shadow": "#111111", "shadow_y": 8},
+      {"t": "が", "size": 118, "color": "#ffffff", "stroke": "#111111", "stroke_w": 8, "shadow": "#111111", "margin_left": -30}]},
+    {"type": "text", "name": "下の文字", "x": 0, "y": 588, "w": 1280, "align": "center", "runs": [
+      {"t": "腑に落ちない", "size": 112, "color": "#ffe100", "stroke": "#111111", "stroke_w": 8, "shadow": "#111111"},
+      {"t": "本当の", "size": 88, "color": "#ffffff", "stroke": "#111111", "stroke_w": 8, "shadow": "#111111"},
+      {"t": "理由", "size": 112, "color": "#ffe100", "stroke": "#111111", "stroke_w": 8, "shadow": "#111111"}]}
+  ]
+}

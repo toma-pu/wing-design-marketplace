@@ -1,0 +1,17 @@
+{
+  "_note": "サムネで使う無料・商用利用可のフォント（すべて Google Fonts / SIL OFL）。key で spec.json から指定する。family はキャンバス・パワポ・Canva で使う名前。",
+  "noto-black":   {"family": "Noto Sans JP",        "weight": 900, "gh": "notosansjp/NotoSansJP[wght].ttf",            "feel": "標準の極太ゴシック。迷ったらこれ。ビジネス・解説・自己啓発"},
+  "dela":         {"family": "Dela Gothic One",     "weight": 400, "gh": "delagothicone/DelaGothicOne-Regular.ttf",    "feel": "さらに太く角ばった見出し。煽り・インパクト・エンタメ"},
+  "zen-kaku":     {"family": "Zen Kaku Gothic New", "weight": 900, "gh": "zenkakugothicnew/ZenKakuGothicNew-Black.ttf","feel": "すっきりした太ゴシック。清潔感・信頼感"},
+  "mplus-black":  {"family": "M PLUS 1p",           "weight": 900, "gh": "mplus1p/MPLUS1p-Black.ttf",                  "feel": "やや丸みのある太ゴシック。やさしい・親しみ"},
+  "rounded":      {"family": "M PLUS Rounded 1c",   "weight": 900, "gh": "mplusrounded1c/MPLUSRounded1c-Black.ttf",    "feel": "丸ゴシック。かわいい・子育て・ゆるい"},
+  "mochiy":       {"family": "Mochiy Pop One",      "weight": 400, "gh": "mochiypopone/MochiyPopOne-Regular.ttf",      "feel": "ポップで丸い。にぎやか・バラエティ"},
+  "potta":        {"family": "Potta One",           "weight": 400, "gh": "pottaone/PottaOne-Regular.ttf",              "feel": "筆っぽいポップ体。和風エンタメ"},
+  "rocknroll":    {"family": "RocknRoll One",       "weight": 400, "gh": "rocknrollone/RocknRollOne-Regular.ttf",      "feel": "クセのある太字。個性・遊び"},
+  "reggae":       {"family": "Reggae One",          "weight": 400, "gh": "reggaeone/ReggaeOne-Regular.ttf",            "feel": "角ばった装飾体。ゲーム・強さ"},
+  "mincho-black": {"family": "Zen Old Mincho",      "weight": 900, "gh": "zenoldmincho/ZenOldMincho-Black.ttf",        "feel": "極太明朝。重み・格式・スピリチュアル・暴露"},
+  "noto-serif":   {"family": "Noto Serif JP",       "weight": 900, "gh": "notoserifjp/NotoSerifJP[wght].ttf",          "feel": "太い明朝。落ち着き・知性"},
+  "shippori":     {"family": "Shippori Mincho B1",  "weight": 800, "gh": "shipporiminchob1/ShipporiMinchoB1-ExtraBold.ttf", "feel": "上品な明朝。上質・大人"},
+  "kaisei":       {"family": "Kaisei Decol",        "weight": 700, "gh": "kaiseidecol/KaiseiDecol-Bold.ttf",           "feel": "装飾のある明朝。エレガント"},
+  "brush":        {"family": "Yuji Syuku",          "weight": 400, "gh": "yujisyuku/YujiSyuku-Regular.ttf",            "feel": "筆文字。和・格言・熱さ"}
+}
